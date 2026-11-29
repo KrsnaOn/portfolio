@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Krishna — Resume | Aspiring AI/ML Engineer</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/0r1nwh4efumrm.css">
+  <style>
+    .resume-container { max-width: 900px; }
+    .resume-sheet { padding-top: 3rem; padding-bottom: 4rem; }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff !important; color: #000 !important; }
+      .resume-sheet { border: none !important; padding: 0 !important; max-width: 100% !important; }
+    }
+  </style>
+</head>
+<body class="_0bjUvq_variable RNs2Mq_variable _6GV5LG_variable antialiased">
+  <script>
+    try {
+      const t = localStorage.getItem("theme") || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", t);
+      document.documentElement.style.colorScheme = t;
+    } catch (_) {}
+  </script>
+
+  <div class="no-print border-b border-line bg-surface">
+    <div class="resume-container mx-auto flex items-center justify-between px-5 py-4 sm:px-8">
+      <a href="index.html" class="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-muted hover:text-fg">
+        <span>← Back to Portfolio</span>
+      </a>
+      <button type="button" onclick="window.print()" class="border border-fg bg-fg px-4 py-2 font-mono text-[11px] uppercase tracking-[0.14em] text-bg transition-colors duration-300 hover:bg-transparent hover:text-fg">
+        Print / Save PDF
+      </button>
+    </div>
+  </div>
+
+  <main class="resume-sheet resume-container mx-auto px-5 sm:px-8">
+    <header class="border-b border-line pb-6">
+      <h1 class="font-display text-4xl font-semibold tracking-tight">KRISHNA</h1>
+      <p class="mt-2 font-mono text-xs uppercase tracking-[0.16em] text-muted">
+        Aspiring AI/ML Engineer · Generative AI · NLP · RAG Systems
+      </p>
+      <div class="mt-4 flex flex-wrap gap-x-5 gap-y-2 font-mono text-xs text-muted">
+        <span>Bhilai, Chhattisgarh, India</span>
+        <a href="mailto:Krishnabarnwal484@gmail.com" class="link-draw text-fg">Krishnabarnwal484@gmail.com</a>
+        <a href="tel:+918602671817" class="link-draw">+91-8602671817</a>
+        <a href="https://www.linkedin.com/in/krishnaon" target="_blank" rel="noopener noreferrer" class="link-draw">linkedin.com/in/krishnaon</a>
+        <a href="https://github.com/KrsnaOn" target="_blank" rel="noopener noreferrer" class="link-draw">github.com/KrsnaOn</a>
+      </div>
+    </header>
+
+    <section class="mt-8">
+      <h2 class="mono-label text-fg">// Career Objective</h2>
+      <p class="mt-3 text-sm leading-relaxed text-muted">
+        AI &amp; ML student building production-style NLP and retrieval systems (RAG pipelines, custom tokenizers, transformer models from scratch) for a live research organization. Seeking an entry-level AI/ML role to apply hands-on experience in LLM tooling, data pipelines, and applied NLP.
+      </p>
+    </section>
+
+    <section class="mt-9">
+      <h2 class="mono-label text-fg">// Projects &amp; Applied Experience</h2>
+      <div class="mt-4 space-y-6">
+        <article class="border-l-2 border-line-strong pl-5">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="text-base font-semibold">Local RAG (Retrieval-Augmented Generation) System — iSignal Research</h3>
+            <span class="font-mono text-[11px] text-faint">Ongoing</span>
+          </div>
+          <ul class="mt-2 space-y-2 text-sm leading-relaxed text-muted">
+            <li>• Built a complete local RAG pipeline using Ollama (Llama3 / Llama3.2), FAISS vector search, and all-MiniLM-L6-v2 sentence embeddings.</li>
+            <li>• Shipped a modular <code>iSignalRAG</code> class supporting live URL ingestion, plus a terminal chatbot (<code>chat.py</code>) and a Jupyter notebook walkthrough for reproducibility.</li>
+            <li>• Builds on an earlier GPT-style transformer implemented from scratch, used to validate the retrieval + generation pipeline end to end.</li>
+          </ul>
+        </article>
+
+        <article class="border-l-2 border-line-strong pl-5">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="text-base font-semibold">LLM Corpus Builder Pipeline — iSignal Research</h3>
+            <span class="font-mono text-[11px] text-faint">43 Passing Tests</span>
+          </div>
+          <ul class="mt-2 space-y-2 text-sm leading-relaxed text-muted">
+            <li>• Designed and shipped a full corpus-building pipeline for LLM training data: Scrapy-based crawler, trafilatura content extraction, MinHash near-duplicate removal, and FAISS indexing.</li>
+            <li>• Covered the pipeline with 43 passing tests to ensure reliability of extraction and deduplication logic.</li>
+          </ul>
+        </article>
+
+        <article class="border-l-2 border-line-strong pl-5">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="text-base font-semibold">NLP &amp; Deep Learning Educational Content — iSignal Research (Siri-LLM)</h3>
+            <span class="font-mono text-[11px] text-faint">github.com/KrsnaOn/Siri-LLM</span>
+          </div>
+          <ul class="mt-2 space-y-2 text-sm leading-relaxed text-muted">
+            <li>• Authored a Transformer Block deep-dive Jupyter notebook covering layer normalization, GELU activations, residual connections, and a from-scratch <code>MiniGPT</code> class.</li>
+            <li>• Built an NLP pipeline walkthrough spanning BPE tokenization through multi-head self-attention, with detailed inline documentation for learners.</li>
+            <li>• Trained a custom byte-pair-encoding (BPE) tokenizer on 5G/telecom-domain vocabulary and visualized the full token + positional embedding pipeline.</li>
+            <li>• Designed a self-attention presentation deck used for educational delivery.</li>
+          </ul>
+        </article>
+
+        <article class="border-l-2 border-line-strong pl-5">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="text-base font-semibold">MEDVEIL — Private Healthcare, Verifiable Claims (Hack a Sol 5.0, IIIT-Naya Raipur)</h3>
+            <span class="font-mono text-[11px] text-faint">2nd Runner-Up · Web3 Track</span>
+          </div>
+          <p class="mt-1 font-mono text-[11px] text-faint">
+            <a href="https://github.com/KrsnaOn/MEDVEIL" target="_blank" rel="noopener noreferrer" class="link-draw text-fg">github.com/KrsnaOn/MEDVEIL</a> · Team: Krishna, Jyoti Dhimar &amp; Aayush Verma
+          </p>
+          <ul class="mt-2 space-y-2 text-sm leading-relaxed text-muted">
+            <li>• Built a privacy-preserving healthcare and insurance claim verification platform allowing hospitals to prove claim validity without exposing patients' sensitive medical details.</li>
+            <li>• Implemented <strong>Zero-Knowledge Proofs (Groth16)</strong> to verify claim eligibility privately, paired with <strong>EdDSA digital signatures</strong> to guarantee claim authenticity and integrity.</li>
+            <li>• Integrated <strong>Solidity smart contracts</strong> to verify proofs on-chain, prevent duplicate claim submissions, and support automated claim settlement.</li>
+            <li>• Secured sensitive medical records off-chain with <strong>AES-256-GCM encryption</strong> and <strong>IPFS</strong> storage so private clinical data remains off the public blockchain.</li>
+          </ul>
+        </article>
+
+        <article class="border-l-2 border-line-strong pl-5">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="text-base font-semibold">Selected GitHub &amp; Hackathon Builds</h3>
+            <span class="font-mono text-[11px] text-faint">2025 — 2026</span>
+          </div>
+          <ul class="mt-2 space-y-2 text-sm leading-relaxed text-muted">
+            <li>• <strong>VULNEX:</strong> AI-assisted Solidity smart contract auditor with SHA-256 report hashing and Ethereum Sepolia attestation via MetaMask (<code>vulnex-one.vercel.app</code>).</li>
+            <li>• <strong>AI Legal Aid Multi-Agent System:</strong> FastAPI orchestrator coordinating 4 specialized agents (Contract Reviewer, Compliance Checker, Q&amp;A RAG, Case Research) with TF-IDF RAG &amp; Groq/IBM Granite.</li>
+            <li>• <strong>Sahi Jagah:</strong> Multilingual civic grievance router &amp; complaint drafter powered by OpenAI jurisdiction taxonomy (<code>sahi-jagah-t8k9.vercel.app</code>).</li>
+            <li>• <strong>Deal-ID Layer (DCGC 2.0 Hack Sprint):</strong> Transaction-level freeze fintech prototype built for GeeksforGeeks × Google Cloud (<code>dead-id.web.app</code>).</li>
+            <li>• <strong>Smart India Hackathon (SIH) — Internal Qualifier:</strong> Qualified internal round at SSTC Bhilai (2025) leading ideation, prototype design, and presentation for an AI problem-solving project.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="mt-9">
+      <h2 class="mono-label text-fg">// Skills &amp; Technologies</h2>
+      <div class="mt-3 space-y-2 text-sm text-muted">
+        <p><strong class="text-fg">AI / ML:</strong> Generative AI, RAG pipelines, NLP (tokenization, self-attention, transformers), AI agents (LangChain, OpenAI API, Groq), Prompt Engineering</p>
+        <p><strong class="text-fg">Tools &amp; Frameworks:</strong> Ollama, FAISS, Scrapy, trafilatura, MinHash, FastAPI, Jupyter, Git/GitHub, VS Code, Google Colab, Canva</p>
+        <p><strong class="text-fg">Web3 &amp; Privacy:</strong> Zero-Knowledge Proofs (Groth16), EdDSA, Solidity, AES-256-GCM, IPFS</p>
+        <p><strong class="text-fg">Programming:</strong> Python, C, C++, JavaScript, TypeScript</p>
+        <p><strong class="text-fg">Web Development:</strong> HTML, CSS, Tailwind CSS, Next.js, Responsive Design</p>
+      </div>
+    </section>
+
+    <section class="mt-9">
+      <h2 class="mono-label text-fg">// Education &amp; Achievements</h2>
+      <div class="mt-3 space-y-2 text-sm text-muted">
+        <div class="flex flex-wrap justify-between gap-2">
+          <p><strong class="text-fg">B.Tech, Computer Science &amp; Engineering (AI &amp; ML)</strong> — Shri Shankaracharya Technical Campus (SSTC), Bhilai</p>
+          <span class="font-mono text-xs text-faint">Expected 2028</span>
+        </div>
+        <p>• <strong>2nd Runner-Up (Web3 Track)</strong> — Hack a Sol 5.0 at IIIT-Naya Raipur for MEDVEIL (Team: Krishna, Jyoti Dhimar &amp; Aayush Verma)</p>
+        <p>• Qualified Internal Round — Smart India Hackathon (SIH) 2025</p>
+        <p>• Active in hackathons, open-source events, and AI/ML student communities</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

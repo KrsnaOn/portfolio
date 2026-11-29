@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" style="color-scheme: dark;">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preload" href="fonts/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="preload" href="fonts/237858b39a32779d-s.p.2cyn07wtgehh0.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="preload" href="fonts/53897e768d329f66-s.p.3t6q91iet4nsy.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="stylesheet" href="css/0r1nwh4efumrm.css">
+  <link rel="stylesheet" href="css/custom.css">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <title>Krishna — AI &amp; ML Engineer</title>
+  <meta name="description" content="Building production-style NLP, RAG pipelines, and custom transformers — from first principles through deployment.">
+  <meta name="author" content="Krishna">
+  <meta name="keywords" content="Krishna,KrsnaOn,AI ML Engineer,Generative AI,NLP,RAG,FAISS,Ollama,LangChain,Transformers,SSTC Bhilai">
+  <meta property="og:title" content="Krishna — AI &amp; ML Engineer">
+  <meta property="og:description" content="Building production-style NLP, RAG pipelines, and custom transformers — from first principles through deployment.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body class="_0bjUvq_variable RNs2Mq_variable _6GV5LG_variable antialiased">
+  <script>
+    (() => {
+      try {
+        const stored = localStorage.getItem("theme") || "system";
+        const resolved = stored === "system"
+          ? (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+          : stored;
+        document.documentElement.setAttribute("data-theme", resolved);
+        document.documentElement.style.colorScheme = resolved;
+      } catch (_) {}
+    })();
+  </script>
+
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:bg-fg focus:px-4 focus:py-2 focus:font-mono focus:text-xs focus:uppercase focus:tracking-widest focus:text-bg">
+    Skip to content
+  </a>
+
+  <!-- Top scroll progress bar -->
+  <div id="scroll-progress" aria-hidden="true" class="fixed left-0 top-0 z-[120] h-[2px] w-full origin-left bg-fg" style="transform:scaleX(0)"></div>
+
+  <!-- Fixed Header & Nav -->
+  <header id="site-header" class="fixed inset-x-0 top-0 z-[110] transition-[background-color,backdrop-filter,border-color,padding] duration-400 border-b border-transparent py-5" style="background-color:transparent">
+    <nav aria-label="Primary" class="mx-auto flex max-w-[1240px] items-center justify-between px-5 sm:px-8 lg:px-12">
+      <a href="#home" class="group flex items-center gap-2.5 font-mono text-xs font-medium uppercase tracking-[0.2em]" aria-label="Krishna — back to top">
+        <span class="grid h-8 w-8 shrink-0 place-items-center border border-fg text-[11px] font-bold transition-colors duration-300 group-hover:bg-fg group-hover:text-bg">K</span>
+      </a>
+
+      <ul class="nav-desktop items-center">
+        <li>
+          <a href="#about" data-nav-link="about" class="relative block px-3.5 py-2 font-mono text-[11px] uppercase tracking-[0.12em] transition-colors duration-300 text-faint hover:text-fg">
+            About<span class="nav-active-line" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#skills" data-nav-link="skills" class="relative block px-3.5 py-2 font-mono text-[11px] uppercase tracking-[0.12em] transition-colors duration-300 text-faint hover:text-fg">
+            Skills<span class="nav-active-line" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#experience" data-nav-link="experience" class="relative block px-3.5 py-2 font-mono text-[11px] uppercase tracking-[0.12em] transition-colors duration-300 text-faint hover:text-fg">
+            Experience<span class="nav-active-line" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#projects" data-nav-link="projects" class="relative block px-3.5 py-2 font-mono text-[11px] uppercase tracking-[0.12em] transition-colors duration-300 text-faint hover:text-fg">
+            Projects<span class="nav-active-line" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#hackathons" data-nav-link="hackathons" class="relative block px-3.5 py-2 font-mono text-[11px] uppercase tracking-[0.12em] transition-colors duration-300 text-faint hover:text-fg">
+            Hackathons<span class="nav-active-line" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#research" data-nav-link="research" class="relative block px-3.5 py-2 font-mono text-[11px] uppercase tracking-[0.12em] transition-colors duration-300 text-faint hover:text-fg">
+            Notebooks<span class="nav-active-line" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#contact" data-nav-link="contact" class="relative block px-3.5 py-2 font-mono text-[11px] uppercase tracking-[0.12em] transition-colors duration-300 text-faint hover:text-fg">
+            Contact<span class="nav-active-line" aria-hidden="true"></span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="flex items-center gap-2.5">
+        <button id="theme-toggle" type="button" aria-label="Toggle theme" class="group relative grid h-9 w-9 place-items-center border border-line text-fg transition-colors duration-300 hover:border-fg hover:bg-fg hover:text-bg">
+          <svg id="theme-icon-sun" class="hidden" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.2"></circle>
+            <path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"></path>
+          </svg>
+          <svg id="theme-icon-moon" class="hidden" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.5 14.2A8.6 8.6 0 1 1 9.8 3.5a6.9 6.9 0 0 0 10.7 10.7Z"></path>
+          </svg>
+        </button>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" class="nav-mobile-toggle relative h-9 w-9 place-items-center border border-line transition-colors duration-300 hover:border-fg">
+          <span class="relative block h-2.5 w-4">
+            <span id="menu-bar-top" class="absolute left-0 top-0 block h-px w-full bg-fg transition-transform duration-300"></span>
+            <span id="menu-bar-bottom" class="absolute left-0 bottom-0 block h-px w-full bg-fg transition-transform duration-300"></span>
+          </span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Full-Screen Menu -->
+  <div id="mobile-menu" aria-hidden="true" class="fixed inset-0 z-[105] flex flex-col overflow-y-auto bg-bg px-7 pb-12 pt-24 xl:hidden">
+    <nav aria-label="Mobile" class="my-auto">
+      <ul class="space-y-1">
+        <li class="border-b border-line"><a href="#home" class="flex items-baseline gap-4 py-3.5"><span class="font-mono text-[11px] text-faint">00</span><span class="font-display text-3xl font-medium tracking-tight">Home</span></a></li>
+        <li class="border-b border-line"><a href="#about" class="flex items-baseline gap-4 py-3.5"><span class="font-mono text-[11px] text-faint">01</span><span class="font-display text-3xl font-medium tracking-tight">About</span></a></li>
+        <li class="border-b border-line"><a href="#skills" class="flex items-baseline gap-4 py-3.5"><span class="font-mono text-[11px] text-faint">02</span><span class="font-display text-3xl font-medium tracking-tight">Skills</span></a></li>
+        <li class="border-b border-line"><a href="#experience" class="flex items-baseline gap-4 py-3.5"><span class="font-mono text-[11px] text-faint">03</span><span class="font-display text-3xl font-medium tracking-tight">Experience</span></a></li>
+        <li class="border-b border-line"><a href="#projects" class="flex items-baseline gap-4 py-3.5"><span class="font-mono text-[11px] text-faint">04</span><span class="font-display text-3xl font-medium tracking-tight">Projects</span></a></li>
+        <li class="border-b border-line"><a href="#hackathons" class="flex items-baseline gap-4 py-3.5"><span class="font-mono text-[11px] text-faint">05</span><span class="font-display text-3xl font-medium tracking-tight">Hackathons</span></a></li>
+        <li class="border-b border-line"><a href="#research" class="flex items-baseline gap-4 py-3.5"><span class="font-mono text-[11px] text-faint">06</span><span class="font-display text-3xl font-medium tracking-tight">Notebooks</span></a></li>
+        <li class="border-b border-line"><a href="#contact" class="flex items-baseline gap-4 py-3.5"><span class="font-mono text-[11px] text-faint">07</span><span class="font-display text-3xl font-medium tracking-tight">Contact</span></a></li>
+      </ul>
+    </nav>
+    <div class="mt-10 shrink-0 font-mono text-[11px] uppercase tracking-[0.16em] text-faint">
+      <a href="mailto:Krishnabarnwal484@gmail.com" class="link-draw break-all">Krishnabarnwal484@gmail.com</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- 00 / Hero -->
+    <section id="home" class="relative flex min-h-[100svh] items-center overflow-hidden pt-24">
+      <div class="dot-matrix absolute inset-0" aria-hidden="true"></div>
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="relative z-10 mx-auto w-full max-w-[1240px] px-5 sm:px-8 lg:px-12">
+        <div class="hero-stagger mb-8 flex flex-wrap items-center gap-x-5 gap-y-2" style="--hero-delay: 80ms">
+          <span class="mono-label flex items-center gap-2">
+            <span class="relative flex h-1.5 w-1.5">
+              <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-fg opacity-60"></span>
+              <span class="relative inline-flex h-1.5 w-1.5 rounded-full bg-fg"></span>
+            </span>
+            Open to AI/ML roles
+          </span>
+          <span class="mono-label flex items-center gap-1.5">
+            <svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 10.5c0 6-8 11.5-8 11.5s-8-5.5-8-11.5a8 8 0 0 1 16 0Z"></path>
+              <circle cx="12" cy="10.3" r="2.8"></circle>
+            </svg>
+            Bhilai, Chhattisgarh, IN
+          </span>
+        </div>
+
+        <h1 class="hero-stagger max-w-5xl text-[clamp(2.6rem,9vw,7.2rem)] font-semibold leading-[0.93] tracking-[-0.045em]" style="--hero-delay: 160ms">
+          AI systems.<br>Built to ship.
+        </h1>
+
+        <div class="hero-stagger mt-7 flex items-baseline gap-3 font-mono text-[13px] sm:text-base md:text-lg" style="--hero-delay: 240ms">
+          <span class="select-none text-faint" aria-hidden="true">&gt;</span>
+          <span class="font-medium">
+            <span id="hero-typed" aria-hidden="true"></span><span class="caret" aria-hidden="true"></span>
+            <span class="sr-only">Aspiring AI/ML Engineer</span>
+          </span>
+        </div>
+
+        <p class="hero-stagger mt-8 max-w-xl text-base leading-relaxed text-muted sm:text-lg" style="--hero-delay: 320ms">
+          Building production-style NLP, RAG pipelines, and custom transformers — from first principles through deployment.
+        </p>
+
+        <div class="hero-stagger mt-11 flex flex-wrap items-center gap-3" style="--hero-delay: 400ms">
+          <a href="#projects" class="magnetic-btn relative inline-flex items-center justify-center gap-2.5 px-6 py-3.5 font-mono text-[11px] uppercase tracking-[0.16em] select-none bg-fg text-bg hover:bg-transparent hover:text-fg border border-fg">
+            View Projects
+            <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 12h15M13 6l6 6-6 6"></path>
+            </svg>
+          </a>
+          <a href="resume.html" target="_blank" rel="noopener noreferrer" class="magnetic-btn relative inline-flex items-center justify-center gap-2.5 px-6 py-3.5 font-mono text-[11px] uppercase tracking-[0.16em] select-none border border-line-strong text-fg hover:bg-fg hover:text-bg">
+            View Resume
+            <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3v12M7 10.5l5 5 5-5M4 20.5h16"></path>
+            </svg>
+          </a>
+          <a href="#contact" class="magnetic-btn relative inline-flex items-center justify-center gap-2.5 px-6 py-3.5 font-mono text-[11px] uppercase tracking-[0.16em] select-none text-muted hover:text-fg">
+            Contact
+          </a>
+        </div>
+
+        <ul class="hero-stagger mt-12 flex items-center gap-3" style="--hero-delay: 480ms">
+          <li>
+            <a href="https://github.com/KrsnaOn" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (KrsnaOn)" class="grid h-10 w-10 place-items-center border border-line text-muted transition-all duration-300 hover:-translate-y-0.5 hover:border-fg hover:bg-fg hover:text-bg">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.04 1.78 2.72 1.27 3.38.97.1-.75.4-1.27.73-1.56-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .96-.3 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.48 3.14-1.18 3.14-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12A11.5 11.5 0 0 0 12 .5Z"></path>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/krishnaon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" class="grid h-10 w-10 place-items-center border border-line text-muted transition-all duration-300 hover:-translate-y-0.5 hover:border-fg hover:bg-fg hover:text-bg">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.36V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13Zm1.78 13.02H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .78 0 1.74v20.52C0 23.22.79 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.74V1.74C24 .78 23.2 0 22.22 0Z"></path>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:Krishnabarnwal484@gmail.com" aria-label="Send an email" class="grid h-10 w-10 place-items-center border border-line text-muted transition-all duration-300 hover:-translate-y-0.5 hover:border-fg hover:bg-fg hover:text-bg">
+              <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2.5" y="4.5" width="19" height="15" rx="1.5"></rect>
+                <path d="m3 6 9 6.5L21 6"></path>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <a href="#about" aria-label="Scroll to About" class="hero-stagger absolute bottom-7 left-1/2 z-10 hidden -translate-x-1/2 flex-col items-center gap-2 text-faint transition-colors duration-300 hover:text-fg md:flex" style="--hero-delay: 750ms">
+        <span class="mono-label">Scroll</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 4v15M6 13l6 6 6-6"></path>
+        </svg>
+      </a>
+    </section>
+
+    <!-- 01 / About -->
+    <section id="about" class="mx-auto max-w-[1240px] scroll-mt-24 px-5 py-24 sm:px-8 md:py-32 lg:px-12">
+      <header class="mb-14 md:mb-20">
+        <div class="reveal flex items-center gap-4">
+          <span class="mono-label">01 <span class="mx-1 opacity-40">/</span> About</span>
+          <span class="h-px flex-1 bg-line"></span>
+        </div>
+        <h2 class="reveal mt-6 max-w-3xl text-4xl font-semibold leading-[1.05] sm:text-5xl md:text-6xl" style="--reveal-delay: 80ms">
+          First-principles AI, built to retrieve.
+        </h2>
+      </header>
+
+      <div class="mb-16 grid grid-cols-2 border-y border-line md:mb-20 md:grid-cols-4">
+        <div class="reveal border-line px-1 py-7 [&:nth-child(even)]:border-l md:border-l md:first:border-l-0 md:[&:nth-child(even)]:border-l">
+          <div class="font-display text-4xl font-semibold tracking-tight md:text-5xl">8</div>
+          <div class="mono-label mt-2">GitHub Repos</div>
+        </div>
+        <div class="reveal border-line px-1 py-7 [&:nth-child(even)]:border-l md:border-l md:first:border-l-0 md:[&:nth-child(even)]:border-l" style="--reveal-delay: 70ms">
+          <div class="font-display text-4xl font-semibold tracking-tight md:text-5xl">43</div>
+          <div class="mono-label mt-2">Pipeline Tests</div>
+        </div>
+        <div class="reveal border-line px-1 py-7 [&:nth-child(even)]:border-l md:border-l md:first:border-l-0 md:[&:nth-child(even)]:border-l" style="--reveal-delay: 140ms">
+          <div class="font-display text-4xl font-semibold tracking-tight md:text-5xl">8</div>
+          <div class="mono-label mt-2">Shipped Builds</div>
+        </div>
+        <div class="reveal border-line px-1 py-7 [&:nth-child(even)]:border-l md:border-l md:first:border-l-0 md:[&:nth-child(even)]:border-l" style="--reveal-delay: 210ms">
+          <div class="font-display text-4xl font-semibold tracking-tight md:text-5xl">2nd</div>
+          <div class="mono-label mt-2">Runner-Up · Hack a Sol 5.0</div>
+        </div>
+      </div>
+
+      <div class="grid gap-14 lg:grid-cols-[1.15fr_1fr] lg:gap-20">
+        <div>
+          <span class="reveal mono-label">// profile</span>
+          <div class="mt-5 space-y-5">
+            <p class="reveal text-lg leading-relaxed text-fg md:text-xl" style="--reveal-delay: 60ms">
+              AI &amp; ML student building production-style NLP and retrieval systems — from local RAG pipelines and deduplicated LLM corpora to custom BPE tokenizers and transformer models from scratch.
+            </p>
+            <p class="reveal leading-relaxed text-muted" style="--reveal-delay: 120ms">
+              Hands-on across LLM tooling (Ollama, FAISS, LangChain, OpenAI &amp; Groq APIs), web data ingestion (Scrapy, trafilatura, MinHash), and full-stack AI prototypes shipped for live research at iSignal Research and national hackathons.
+            </p>
+            <p class="reveal leading-relaxed text-muted" style="--reveal-delay: 180ms">
+              Currently pursuing a B.Tech in Computer Science &amp; Engineering (AI &amp; ML) at Shri Shankaracharya Technical Campus (SSTC), Bhilai (Expected 2028), while seeking an entry-level AI/ML role in applied NLP, LLM tooling, and data pipelines.
+            </p>
+          </div>
+        </div>
+
+        <div>
+          <span class="reveal mono-label">// education</span>
+          <ul class="mt-5 space-y-3">
+            <li class="reveal card p-6" style="--reveal-delay: 80ms">
+              <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                <h3 class="text-base font-semibold tracking-tight">Shri Shankaracharya Technical Campus (SSTC)</h3>
+                <span class="font-mono text-[11px] text-faint">Expected 2028</span>
+              </div>
+              <p class="mt-2 text-sm text-muted">B.Tech, Computer Science &amp; Engineering</p>
+              <p class="mt-1 text-sm text-muted">Specialization: Artificial Intelligence &amp; Machine Learning</p>
+              <div class="mt-4 flex items-center gap-3 border-t border-line pt-4">
+                <span class="font-mono text-xs font-semibold">AI &amp; ML Track</span>
+                <span class="h-3 w-px bg-line"></span>
+                <span class="font-mono text-[11px] text-faint">Bhilai, Chhattisgarh, IN</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="reveal mt-3 border border-fg bg-fg p-6 text-bg" style="--reveal-delay: 160ms">
+            <span class="font-mono text-[11px] uppercase tracking-[0.18em] opacity-60">Achievements &amp; Recognition</span>
+            <h3 class="mt-3 text-lg font-semibold tracking-tight">2nd Runner-Up — Hack a Sol 5.0 (Web3 Track)</h3>
+            <p class="mt-1 font-mono text-[11px] opacity-70">IIIT-Naya Raipur · MEDVEIL (with Jyoti Dhimar &amp; Aayush Verma)</p>
+            <p class="mt-3 text-sm leading-relaxed opacity-85">
+              Built MEDVEIL, a privacy-preserving healthcare insurance claim verification platform using Groth16 Zero-Knowledge Proofs, EdDSA signatures, Solidity smart contracts, AES-256-GCM, and IPFS.
+            </p>
+            <div class="mt-4 border-t pt-4" style="border-color: rgba(128, 128, 128, 0.35)">
+              <p class="text-sm font-semibold tracking-tight">Smart India Hackathon (SIH) 2025 — Internal Qualifier</p>
+              <p class="mt-1 font-mono text-[11px] opacity-70">SSTC Bhilai · AI Problem-Solving Prototype &amp; Team Pitch</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Skills -->
+    <section id="skills" class="scroll-mt-24 border-y border-line bg-surface py-24 md:py-32">
+      <div class="mx-auto max-w-[1240px] px-5 sm:px-8 lg:px-12">
+        <header class="mb-14 md:mb-20">
+          <div class="reveal flex items-center gap-4">
+            <span class="mono-label">02 <span class="mx-1 opacity-40">/</span> Skills</span>
+            <span class="h-px flex-1 bg-line"></span>
+          </div>
+          <h2 class="reveal mt-6 max-w-3xl text-4xl font-semibold leading-[1.05] sm:text-5xl md:text-6xl" style="--reveal-delay: 80ms">
+            The stack I build with.
+          </h2>
+          <p class="reveal mt-6 max-w-2xl text-base leading-relaxed text-muted md:text-lg" style="--reveal-delay: 160ms">
+            Hover any logo to bring it back to full colour.
+          </p>
+        </header>
+
+        <div class="space-y-14">
+          <!-- Programming Languages -->
+          <div>
+            <div class="reveal mb-7 flex items-center gap-4">
+              <h3 class="mono-label whitespace-nowrap text-fg">Programming Languages</h3>
+              <span class="h-px flex-1 bg-line"></span>
+              <span class="font-mono text-[11px] text-faint">05</span>
+            </div>
+            <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+              <li class="reveal">
+                <div class="skill-tile card group flex h-full flex-col items-center justify-center gap-3.5 px-3 py-7" tabindex="0">
+                  <span class="relative block h-9 w-9" aria-hidden="true">
+                    <span class="logo-mono absolute inset-0" style="mask-image:url(images/python-plain.svg);-webkit-mask-image:url(images/python-plain.svg)"></span>
+                    <img src="images/python-original.svg" alt="" loading="lazy" decoding="async" class="logo-color absolute inset-0 h-full w-full object-contain">
+                  </span>
+                  <span class="text-center font-mono text-[11px] tracking-tight text-muted transition-colors duration-300 group-hover:text-fg">Python</span>
+                </div>
+              </li>
+              <li class="reveal" style="--reveal-delay: 50ms">
+                <div class="skill-tile card group flex h-full flex-col items-center justify-center gap-3.5 px-3 py-7" tabindex="0">
+                  <span class="relative block h-9 w-9" aria-hidden="true">
+                    <span class="logo-mono absolute inset-0" style="mask-image:url(images/c-original.svg);-webkit-mask-image:url(images/c-original.svg)"></span>
+                    <img src="images/c-original.svg" alt="" loading="lazy" decoding="async" class="logo-color absolute inset-0 h-full w-full object-contain">
+                  </span>
+                  <span class="text-center font-mono text-[11px] tracking-tight text-muted transition-colors duration-300 group-hover:text-fg">C</span>
+                </div>
+              </li>
+              <li class="reveal" style="--reveal-delay: 100ms">
+                <div class="skill-tile card group flex h-full flex-col items-center justify-center gap-3.5 px-3 py-7" tabindex="0">
+                  <span class="relative block h-9 w-9" aria-hidden="true">
+                    <span class="logo-mono absolute inset-0" style="mask-image:url(images/cplusplus-plain.svg);-webkit-mask-image:url(images/cplusplus-plain.svg)"></span>
+                    <img src="images/cplusplus-original.svg" alt="" loading="lazy" decoding="async" class="logo-color absolute inset-0 h-full w-full object-contain">
+                  </span>
+                  <span class="text-center font-mono text-[11px] tracking-tight text-muted transition-colors duration-300 group-hover:text-fg">C++</span>
+                </div>
+              </li>
+              <li class="reveal" style="--reveal-delay: 150ms">
+                <div class="skill-tile card group flex h-full flex-col items-center justify-center gap-3.5 px-3 py-7" tabindex="0">
+                  <span class="relative block h-9 w-9" aria-hidden="true">
+                    <span class="logo-mono absolute inset-0" style="mask-image:url(images/javascript-plain.svg);-webkit-mask-image:url(images/javascript-plain.svg)"></span>
+                    <img src="images/javascript-original.svg" alt="" loading="lazy" decoding="async" class="logo-color absolute inset-0 h-full w-full object-contain">
+                  </span>
+                  <span class="text-center font-mono text-[11px] tracking-tight text-muted transition-colors duration-300 group-hover:text-fg">JavaScript</span>
+                </div>
+              </li>
+              <li class="reveal" style="--reveal-delay: 200ms">
+                <div class="skill-tile card group flex h-full flex-col items-center justify-center gap-3.5 px-3 py-7" tabindex="0">
+                  <span class="relative block h-9 w-9" aria-hidden="true">
+                    <span class="logo-mono absolute inset-0" style="mask-image:url(images/typescript-plain.svg);-webkit-mask-image:url(images/typescript-plain.svg)"></span>
+                    <img src="images/typescript-original.svg" alt="" loading="lazy" decoding="async" class="logo-color absolute inset-0 h-full w-full object-contain">
+                  </span>
+                  <span class="text-center font-mono text-[11px] tracking-tight text-muted transition-colors duration-300 group-hover:text-fg">TypeScript</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- AI, ML & NLP Systems -->
+          <div>
+            <div class="reveal mb-7 flex items-center gap-4">
+              <h3 class="mono-label whitespace-nowrap text-fg">AI, ML &amp; NLP Systems</h3>
+              <span class="h-px flex-1 bg-line"></span>
+              <span class="font-mono text-[11px] text-faint">13</span>
+            </div>
+            <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+              <li class="reveal">
+                <div class="skill-tile card group flex h-full flex-col items-center justify-center gap-3.5 px-3 py-7" tabindex="0">
+                  <span class="relative block h-9 w-9" aria-hidden="true">
+                    <span class="logo-mono absolute inset-0" style="mask-image:url(images/pytorch-original.svg);-webkit-mask-image:url(images/pytorch-original.svg)"></span>
+                    <img src="images/pytorch-original.svg" alt="" loading="lazy" decoding="async" class="logo-color absolute inset-0 h-full w-full object-contain">
+                  </span>
+                  <span class="text-center font-mono text-[11px] tracking-tight text-muted transition-colors duration-300 group-hover:text-fg">PyTorch</span>
+                </div>
+              </li>
+              <li class="reveal" style="--reveal-delay: 50ms">
+                <div class="skill-tile card group flex h-full flex-col items-center justify-center gap-3.5 px-3 py-7" tabindex="0">
+                  <span class="relative block h-9 w-9" aria-hidden="true">
+                    <span class="logo-mono absolute inset-0" style="mask-image:url(images/jupyter-plain.svg);-webkit-mask-image:url(images/jupyter-plain.svg)"></span>
+                    <img src="images/jupyter-original.svg" alt="" loading="lazy" decoding="async" class="logo-color absolute inset-0 h-full w-full object-contain">
+                  </span>
+                  <span class="text-center font-mono text-[11px] tracking-tight text-muted transition-colors duration-300 group-hover:text-fg">Jupyter</span>
+                </div>
+              </li>
+              <li class="reveal" style="--reveal-delay: 100ms">
+                <div class="skill-tile card group flex h-full flex-col items-center justify-center gap-3.5 px-3 py-7" tabindex="0">
+                  <span class="relative block h-9 w-9" aria-hidden="true">
+                    <span class="logo-mono absolute inset-0" style="mask-image:url(images/fastapi-plain.svg);-webkit-mask-image:url(images/fastapi-plain.svg)"></span>
+                    <img src="images/fastapi-original.svg" alt="" loading="lazy" decoding="async" class="logo-color absolute inset-0 h-full w-full object-contain">
+                  </span>
+                  <span class="text-center font-mono text-[11px] tracking-tight text-muted transition-colors duration-300 group-hover:text-fg">FastAPI</span>
+                </div>
+              </li>
+            </ul>
+            <ul class="reveal mt-3 flex flex-wrap gap-2" style="--reveal-delay: 80ms">
+              <li class="border border-line px-3 py-1.5 font-mono text-[11px] text-muted transition-colors duration-300 hover:border-fg hover:text-fg">Generative AI</li>
+              <li class="border border-line px-3 py-1.5 font-mono text-[11px] text-muted transition-colors duration-300 hover:border-fg hover:text-fg">RAG Pipelines</li>
+              <li class="border border-line px-3 py-1.5 font-mono text-[11px] text-muted transition-colors duration-300 hover:border-fg hover:text-fg">Ollama (Llama3 / 3.2)</li>
+              <li class="border border-line px-3 py-1.5 font-mono text-[11px] text-muted transition-colors duration-300 hover:border-fg hover:text-fg">FAISS Vector Search</li>
+              <li class="border border-line px-3 py-1.5 font-mono text-[11px] text-muted transition-colors duration-300 hover:border-fg hover:text-fg">all-MiniLM-L6-v2</li>
+              <li class="border border-line px-3 py-1.5 font-mono text-[11px] text-muted transition-colors duration-300 hover:border-fg hover:text-fg">BPE Tokenization</li>
+              <li class="border border-line px-3 py-1.5 font-mono text-[11px] text-muted transition-colors duration-300 hover:border-fg hover:text-fg">Self-Attention &amp; Transformers</li>
+              <li class="border border-line px-3 py-1.5 font-mono text-[11px] text-muted transition-colors duration-300 hover:border-fg hover:text-fg">LangChain</li>
+              <li class="border border-line px-3 py-1.5 font-mono text-[11px] text-muted transition-colors duration-300 hover:border-fg hover:text-fg">OpenAI &amp; Groq APIs</li>
+              <li class="border border-line px-3 py-1.5 font-mono text-[11px] text-muted transition-colors duration-300 hover:border-fg hover:text-fg">Prompt Engineering</li>
+            </ul>
+          </div>
+
+          <!-- Data Pipelines, Web & Tools -->
+          <div>
+            <div class="reveal mb-7 flex items-center gap-4">
+              <h3 class="mono-label whitespace-nowrap text-fg">Data Pipelines, Web &amp; Tools</h3>
+              <span class="h-px flex-1 bg-line"></span>
+              <span class="font-mono text-[11px] text-faint">12</span>
+            </div>
+            <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+              <li class="reveal">
+                <div class="skill-tile card group flex h-full flex-col items-center justify-center gap-3.5 px-3 py-7" tabindex="0">
+                  <span class="relative block h-9 w-9" aria-hidden="true">
+                    <span class="logo-mono absolute inset-0" style="mask-image:url(images/html5-plain.svg);-webkit-mask-image:url(images/html5-plain.svg)"></span>
+                    <img src="images/html5-original.svg" alt="" loading="lazy" decoding="async" class="logo-color absolute inset-0 h-full w-full object-contain">
+                  </span>
+                  <span class="text-center font-mono text-[11px] tracking-tight text-muted transition-colors duration-300 group-hover:text-fg">HTML5</span>
+                </div>
+              </li>
+              <li class="reveal" style="--reveal-delay: 50ms">
+                <div class="skill-tile card group flex h-full flex-col items-center justify-center gap-3.5 px-3 py-7" tabindex="0">
+                  <span class="relative block h-9 w-9" aria-hidden="true">
+                    <span class="logo-mono absolute inset-0" style="mask-image:url(images/css3-plain.svg);-webkit-mask-image:url(images/css3-plain.svg)"></span>
+                    <img src="images/css3-original.svg" alt="" loading="lazy" decoding="async" class="logo-color absolute inset-0 h-full w-full object-contain">
+                  </span>
+                  <span class="text-center font-mono text-[11px] tracking-tight text-muted transition-colors duration-300 group-hover:text-fg">CSS3</span>
+                </div>
+              </li>
+              <li class="reveal" style="--reveal-delay: 100ms">
+                <div class="skill-tile card group flex h-full flex-col items-center justify-center gap-3.5 px-3 py-7" tabindex="0">
+                  <span class="relative block h-9 w-9" aria-hidden="true">
+                    <span class="logo-mono absolute inset-0" style="mask-image:url(images/tailwindcss-original.svg);-webkit-mask-image:url(images/tailwindcss-original.svg)"></span>
+                    <img src="images/tailwindcss-original.svg" alt="" loading="lazy" decoding="async" class="logo-color absolute inset-0 h-full w-full object-contain">
+                  </span>
+                  <span class="text-center font-mono text-[11px] tracking-tight text-muted transition-colors duration-300 group-hover:text-fg">Tailwind CSS</span>
+                </div>
+              </li>
+              <li class="reveal" style="--reveal-delay: 150ms">
+                <div class="skill-tile card group flex h-full flex-col items-center justify-center gap-3.5 px-3 py-7" tabindex="0">
+                  <span class="relative block h-9 w-9" aria-hidden="true">
+                    <span class="logo-mono absolute inset-0" style="mask-image:url(images/nextjs-plain.svg);-webkit-mask-image:url(images/nextjs-plain.svg)"></span>
+                    <img src="images/nextjs-original.svg" alt="" loading="lazy" decoding="async" class="logo-color logo-invert-dark absolute inset-0 h-full w-full object-contain">
+                  </span>
+                  <span class="text-center font-mono text-[11px] tracking-tight text-muted transition-colors duration-300 group-hover:text-fg">Next.js</span>
+                </div>
+              </li>
+              <li class="reveal" style="--reveal-delay: 200ms">
+                <div class="skill-tile card group flex h-full flex-col items-center justify-center gap-3.5 px-3 py-7" tabindex="0">
+                  <span class="relative block h-9 w-9" aria-hidden="true">
+                    <span class="logo-mono absolute inset-0" style="mask-image:url(images/vscode-plain.svg);-webkit-mask-image:url(images/vscode-plain.svg)"></span>
+                    <img src="images/vscode-original.svg" alt="" loading="lazy" decoding="async" class="logo-color absolute inset-0 h-full w-full object-contain">
+                  </span>
+                  <span class="text-center font-mono text-[11px] tracking-tight text-muted transition-colors duration-300 group-hover:text-fg">VS Code</span>
+                </div>
+              </li>
+              <li class="reveal" style="--reveal-delay: 250ms">
+                <div class="skill-tile card group flex h-full flex-col items-center justify-center gap-3.5 px-3 py-7" tabindex="0">
+                  <span class="relative block h-9 w-9" aria-hidden="true">
+                    <span class="logo-mono absolute inset-0" style="mask-image:url(images/canva-original.svg);-webkit-mask-image:url(images/canva-original.svg)"></span>
+                    <img src="images/canva-original.svg" alt="" loading="lazy" decoding="async" class="logo-color absolute inset-0 h-full w-full object-contain">
+                  </span>
+                  <span class="text-center font-mono text-[11px] tracking-tight text-muted transition-colors duration-300 group-hover:text-fg">Canva</span>
+                </div>
+              </li>
+            </ul>
+            <ul class="reveal mt-3 flex flex-wrap gap-2" style="--reveal-delay: 80ms">
+              <li class="border border-line px-3 py-1.5 font-mono text-[11px] text-muted transition-colors duration-300 hover:border-fg hover:text-fg">Scrapy</li>
+              <li class="border border-line px-3 py-1.5 font-mono text-[11px] text-muted transition-colors duration-300 hover:border-fg hover:text-fg">trafilatura</li>
+              <li class="border border-line px-3 py-1.5 font-mono text-[11px] text-muted transition-colors duration-300 hover:border-fg hover:text-fg">MinHash</li>
+              <li class="border border-line px-3 py-1.5 font-mono text-[11px] text-muted transition-colors duration-300 hover:border-fg hover:text-fg">Google Colab</li>
+              <li class="border border-line px-3 py-1.5 font-mono text-[11px] text-muted transition-colors duration-300 hover:border-fg hover:text-fg">Responsive Design</li>
+              <li class="border border-line px-3 py-1.5 font-mono text-[11px] text-muted transition-colors duration-300 hover:border-fg hover:text-fg">Automated Testing</li>
+            </ul>
+          </div>
+
+          <!-- Version Control & Platforms -->
+          <div>
+            <div class="reveal mb-7 flex items-center gap-4">
+              <h3 class="mono-label whitespace-nowrap text-fg">Version Control &amp; Deployment</h3>
+              <span class="h-px flex-1 bg-line"></span>
+              <span class="font-mono text-[11px] text-faint">04</span>
+            </div>
+            <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+              <li class="reveal">
+                <div class="skill-tile card group flex h-full flex-col items-center justify-center gap-3.5 px-3 py-7" tabindex="0">
+                  <span class="relative block h-9 w-9" aria-hidden="true">
+                    <span class="logo-mono absolute inset-0" style="mask-image:url(images/git-plain.svg);-webkit-mask-image:url(images/git-plain.svg)"></span>
+                    <img src="images/git-original.svg" alt="" loading="lazy" decoding="async" class="logo-color absolute inset-0 h-full w-full object-contain">
+                  </span>
+                  <span class="text-center font-mono text-[11px] tracking-tight text-muted transition-colors duration-300 group-hover:text-fg">Git</span>
+                </div>
+              </li>
+              <li class="reveal" style="--reveal-delay: 50ms">
+                <div class="skill-tile card group flex h-full flex-col items-center justify-center gap-3.5 px-3 py-7" tabindex="0">
+                  <span class="relative block h-9 w-9" aria-hidden="true">
+                    <span class="logo-mono absolute inset-0" style="mask-image:url(images/github-original.svg);-webkit-mask-image:url(images/github-original.svg)"></span>
+                    <img src="images/github-original.svg" alt="" loading="lazy" decoding="async" class="logo-color logo-invert-dark absolute inset-0 h-full w-full object-contain">
+                  </span>
+                  <span class="text-center font-mono text-[11px] tracking-tight text-muted transition-colors duration-300 group-hover:text-fg">GitHub</span>
+                </div>
+              </li>
+            </ul>
+            <ul class="reveal mt-3 flex flex-wrap gap-2" style="--reveal-delay: 80ms">
+              <li class="border border-line px-3 py-1.5 font-mono text-[11px] text-muted transition-colors duration-300 hover:border-fg hover:text-fg">Vercel</li>
+              <li class="border border-line px-3 py-1.5 font-mono text-[11px] text-muted transition-colors duration-300 hover:border-fg hover:text-fg">Firebase Hosting</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Experience -->
+    <section id="experience" class="mx-auto max-w-[1240px] scroll-mt-24 px-5 py-24 sm:px-8 md:py-32 lg:px-12">
+      <header class="mb-14 md:mb-20">
+        <div class="reveal flex items-center gap-4">
+          <span class="mono-label">03 <span class="mx-1 opacity-40">/</span> Experience</span>
+          <span class="h-px flex-1 bg-line"></span>
+        </div>
+        <h2 class="reveal mt-6 max-w-3xl text-4xl font-semibold leading-[1.05] sm:text-5xl md:text-6xl" style="--reveal-delay: 80ms">
+          Where I have built.
+        </h2>
+      </header>
+
+      <div id="experience-timeline" class="relative">
+        <div aria-hidden="true" class="absolute bottom-2 left-[7px] top-2 w-px bg-line md:left-[calc(11rem+7px)]"></div>
+        <div id="experience-line" aria-hidden="true" class="absolute bottom-2 left-[7px] top-2 w-px origin-top bg-fg md:left-[calc(11rem+7px)]" style="transform:scaleY(0)"></div>
+
+        <ol class="space-y-14 md:space-y-16">
+          <li class="relative">
+            <div class="reveal grid gap-y-4 md:grid-cols-[11rem_1fr]">
+              <div class="hidden pr-10 pt-0.5 text-right md:block">
+                <div class="font-mono text-[11px] uppercase tracking-[0.12em] text-fg">Ongoing</div>
+                <div class="mt-1.5 font-mono text-[11px] text-faint">Research &amp; Applied NLP</div>
+              </div>
+              <div class="relative pl-8 md:pl-10">
+                <span aria-hidden="true" class="absolute left-0 top-[7px] grid h-[15px] w-[15px] place-items-center rounded-full border bg-bg border-fg">
+                  <span class="h-[5px] w-[5px] rounded-full bg-fg"></span>
+                </span>
+                <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                  <h3 class="text-xl font-semibold tracking-tight md:text-2xl">Applied AI / NLP Builder</h3>
+                  <span class="border border-fg px-2 py-0.5 font-mono text-[10px] uppercase tracking-[0.14em]">Ongoing</span>
+                </div>
+                <p class="mt-1.5 font-mono text-sm text-muted">iSignal Research</p>
+                <p class="mt-2 font-mono text-[11px] uppercase tracking-[0.12em] text-faint md:hidden">Ongoing · Research &amp; Applied NLP</p>
+                <ul class="mt-5 space-y-2.5">
+                  <li class="relative pl-5 text-sm leading-relaxed text-muted">
+                    <span aria-hidden="true" class="absolute left-0 top-[9px] h-px w-2.5 bg-line-strong"></span>
+                    Built a complete local RAG pipeline using Ollama (Llama3 / Llama3.2), FAISS vector search, and all-MiniLM-L6-v2 embeddings, shipping a modular <code>iSignalRAG</code> class with live URL ingestion, a terminal chatbot (<code>chat.py</code>), and a reproducible Jupyter walkthrough.
+                  </li>
+                  <li class="relative pl-5 text-sm leading-relaxed text-muted">
+                    <span aria-hidden="true" class="absolute left-0 top-[9px] h-px w-2.5 bg-line-strong"></span>
+                    Designed and shipped an LLM Corpus Builder pipeline (Scrapy crawler, trafilatura extraction, MinHash near-duplicate removal, and FAISS indexing), verified with 43 passing automated tests.
+                  </li>
+                  <li class="relative pl-5 text-sm leading-relaxed text-muted">
+                    <span aria-hidden="true" class="absolute left-0 top-[9px] h-px w-2.5 bg-line-strong"></span>
+                    Authored Transformer Block and NLP pipeline educational notebooks featuring a from-scratch <code>MiniGPT</code> class, a custom 5G/telecom BPE tokenizer, and a self-attention deck.
+                  </li>
+                </ul>
+                <ul class="mt-5 flex flex-wrap gap-1.5">
+                  <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Python</li>
+                  <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Ollama</li>
+                  <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">FAISS</li>
+                  <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Scrapy</li>
+                  <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">MinHash</li>
+                  <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Jupyter</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <li class="relative">
+            <div class="reveal grid gap-y-4 md:grid-cols-[11rem_1fr]" style="--reveal-delay: 60ms">
+              <div class="hidden pr-10 pt-0.5 text-right md:block">
+                <div class="font-mono text-[11px] uppercase tracking-[0.12em] text-fg">2025 — 2026</div>
+                <div class="mt-1.5 font-mono text-[11px] text-faint">Bhilai, IN</div>
+              </div>
+              <div class="relative pl-8 md:pl-10">
+                <span aria-hidden="true" class="absolute left-0 top-[7px] grid h-[15px] w-[15px] place-items-center rounded-full border bg-bg border-line-strong">
+                  <span class="h-[5px] w-[5px] rounded-full bg-line-strong"></span>
+                </span>
+                <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                  <h3 class="text-xl font-semibold tracking-tight md:text-2xl">AI Agent &amp; Full-Stack Prototype Builder</h3>
+                </div>
+                <p class="mt-1.5 font-mono text-sm text-muted">Self-Directed &amp; National Hackathons</p>
+                <p class="mt-2 font-mono text-[11px] uppercase tracking-[0.12em] text-faint md:hidden">2025 — 2026 · Bhilai, IN</p>
+                <ul class="mt-5 space-y-2.5">
+                  <li class="relative pl-5 text-sm leading-relaxed text-muted">
+                    <span aria-hidden="true" class="absolute left-0 top-[9px] h-px w-2.5 bg-line-strong"></span>
+                    Explored AI agent orchestration with LangChain, OpenAI, and Groq APIs — shipping a 4-agent Legal Aid system with FastAPI and TF-IDF RAG, plus Sahi Jagah for multilingual civic grievance routing.
+                  </li>
+                  <li class="relative pl-5 text-sm leading-relaxed text-muted">
+                    <span aria-hidden="true" class="absolute left-0 top-[9px] h-px w-2.5 bg-line-strong"></span>
+                    Delivered hackathon-winning and finalist prototypes including MEDVEIL (2nd Runner-Up, Web3 Track at Hack a Sol 5.0, IIIT-Naya Raipur), VULNEX (AI Solidity auditor with Ethereum Sepolia attestation), and Deal-ID Layer (transaction-level freeze system for DCGC 2.0).
+                  </li>
+                </ul>
+                <ul class="mt-5 flex flex-wrap gap-1.5">
+                  <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">LangChain</li>
+                  <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">OpenAI API</li>
+                  <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">FastAPI</li>
+                  <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Groq</li>
+                  <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">JavaScript</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <li class="relative">
+            <div class="reveal grid gap-y-4 md:grid-cols-[11rem_1fr]" style="--reveal-delay: 120ms">
+              <div class="hidden pr-10 pt-0.5 text-right md:block">
+                <div class="font-mono text-[11px] uppercase tracking-[0.12em] text-fg">2025</div>
+                <div class="mt-1.5 font-mono text-[11px] text-faint">SSTC Bhilai, IN</div>
+              </div>
+              <div class="relative pl-8 md:pl-10">
+                <span aria-hidden="true" class="absolute left-0 top-[7px] grid h-[15px] w-[15px] place-items-center rounded-full border bg-bg border-line-strong">
+                  <span class="h-[5px] w-[5px] rounded-full bg-line-strong"></span>
+                </span>
+                <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                  <h3 class="text-xl font-semibold tracking-tight md:text-2xl">Team Lead — SIH Internal Qualifier</h3>
+                </div>
+                <p class="mt-1.5 font-mono text-sm text-muted">Smart India Hackathon · SSTC Bhilai</p>
+                <p class="mt-2 font-mono text-[11px] uppercase tracking-[0.12em] text-faint md:hidden">2025 · SSTC Bhilai, IN</p>
+                <ul class="mt-5 space-y-2.5">
+                  <li class="relative pl-5 text-sm leading-relaxed text-muted">
+                    <span aria-hidden="true" class="absolute left-0 top-[9px] h-px w-2.5 bg-line-strong"></span>
+                    Qualified the internal Smart India Hackathon round at Shri Shankaracharya Technical Campus with an AI-based problem-solving project.
+                  </li>
+                  <li class="relative pl-5 text-sm leading-relaxed text-muted">
+                    <span aria-hidden="true" class="absolute left-0 top-[9px] h-px w-2.5 bg-line-strong"></span>
+                    Led problem framing, prototype architecture design, and final pitch presentation with the team.
+                  </li>
+                </ul>
+                <ul class="mt-5 flex flex-wrap gap-1.5">
+                  <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Generative AI</li>
+                  <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Applied ML</li>
+                  <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Prototyping</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 04 / Projects -->
+    <section id="projects" class="mx-auto max-w-[1240px] scroll-mt-24 px-5 py-24 sm:px-8 md:py-32 lg:px-12">
+      <header class="mb-14 md:mb-20">
+        <div class="reveal flex items-center gap-4">
+          <span class="mono-label">04 <span class="mx-1 opacity-40">/</span> Projects</span>
+          <span class="h-px flex-1 bg-line"></span>
+        </div>
+        <h2 class="reveal mt-6 max-w-3xl text-4xl font-semibold leading-[1.05] sm:text-5xl md:text-6xl" style="--reveal-delay: 80ms">
+          Things I have built.
+        </h2>
+        <p class="reveal mt-6 max-w-2xl text-base leading-relaxed text-muted md:text-lg" style="--reveal-delay: 160ms">
+          Select any project for the full technical breakdown.
+        </p>
+      </header>
+
+      <ul class="grid gap-4 md:grid-cols-2">
+        <!-- Project 1: Local RAG -->
+        <li class="reveal h-full">
+          <article class="card group flex h-full flex-col p-7 md:p-8">
+            <div class="flex items-start justify-between gap-4">
+              <h3 class="text-xl font-semibold leading-snug tracking-tight md:text-2xl">Local RAG System (iSignalRAG)</h3>
+              <a href="https://github.com/KrsnaOn" target="_blank" rel="noopener noreferrer" aria-label="Local RAG System on GitHub" class="mt-0.5 shrink-0 text-faint transition-colors duration-300 hover:text-fg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.04 1.78 2.72 1.27 3.38.97.1-.75.4-1.27.73-1.56-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .96-.3 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.48 3.14-1.18 3.14-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12A11.5 11.5 0 0 0 12 .5Z"></path></svg>
+              </a>
+            </div>
+            <p class="mt-4 text-sm leading-relaxed text-muted">
+              A complete local retrieval-augmented generation pipeline powered by Ollama (Llama3 / Llama3.2), FAISS vector search, and all-MiniLM-L6-v2 embeddings with live URL ingestion and a terminal chatbot.
+            </p>
+            <dl class="mt-7 grid grid-cols-3 gap-px border border-line bg-line">
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">Local LLM</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">Llama3.2</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">Local LLM</span></dd></div>
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">Vector index</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">FAISS</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">Vector Search</span></dd></div>
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">Embeddings</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">MiniLM</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">Embeddings</span></dd></div>
+            </dl>
+            <ul class="mt-6 flex flex-wrap gap-1.5">
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Python</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Ollama</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">FAISS</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Jupyter</li>
+            </ul>
+            <div class="mt-auto flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-line pt-6">
+              <button type="button" data-project-open="local-rag" class="group/btn inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-fg">
+                <span class="link-draw">Details</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" class="transition-transform duration-300 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </button>
+              <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-faint">iSignal Research · Ongoing</span>
+            </div>
+          </article>
+        </li>
+
+        <!-- Project 2: LLM Corpus Builder -->
+        <li class="reveal h-full" style="--reveal-delay: 80ms">
+          <article class="card group flex h-full flex-col p-7 md:p-8">
+            <div class="flex items-start justify-between gap-4">
+              <h3 class="text-xl font-semibold leading-snug tracking-tight md:text-2xl">LLM Corpus Builder Pipeline</h3>
+              <a href="https://github.com/KrsnaOn" target="_blank" rel="noopener noreferrer" aria-label="LLM Corpus Builder Pipeline on GitHub" class="mt-0.5 shrink-0 text-faint transition-colors duration-300 hover:text-fg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.04 1.78 2.72 1.27 3.38.97.1-.75.4-1.27.73-1.56-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .96-.3 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.48 3.14-1.18 3.14-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12A11.5 11.5 0 0 0 12 .5Z"></path></svg>
+              </a>
+            </div>
+            <p class="mt-4 text-sm leading-relaxed text-muted">
+              An end-to-end LLM training-corpus ingestion pipeline combining Scrapy crawling, trafilatura content extraction, MinHash near-duplicate filtering, and FAISS indexing — backed by 43 passing tests.
+            </p>
+            <dl class="mt-7 grid grid-cols-3 gap-px border border-line bg-line">
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">Passing tests</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">43</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">Passing tests</span></dd></div>
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">Deduplication</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">MinHash</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">Near-Dedup</span></dd></div>
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">Indexing</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">FAISS</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">Corpus Index</span></dd></div>
+            </dl>
+            <ul class="mt-6 flex flex-wrap gap-1.5">
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Scrapy</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">trafilatura</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">MinHash</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">FAISS</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">43 Tests</li>
+            </ul>
+            <div class="mt-auto flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-line pt-6">
+              <button type="button" data-project-open="corpus-builder" class="group/btn inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-fg">
+                <span class="link-draw">Details</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" class="transition-transform duration-300 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </button>
+              <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-faint">iSignal Research</span>
+            </div>
+          </article>
+        </li>
+
+        <!-- Project 3: Siri-LLM -->
+        <li class="reveal h-full">
+          <article class="card group flex h-full flex-col p-7 md:p-8">
+            <div class="flex items-start justify-between gap-4">
+              <h3 class="text-xl font-semibold leading-snug tracking-tight md:text-2xl">Siri-LLM — Transformer From Scratch</h3>
+              <a href="https://github.com/KrsnaOn/Siri-LLM" target="_blank" rel="noopener noreferrer" aria-label="Siri-LLM on GitHub" class="mt-0.5 shrink-0 text-faint transition-colors duration-300 hover:text-fg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.04 1.78 2.72 1.27 3.38.97.1-.75.4-1.27.73-1.56-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .96-.3 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.48 3.14-1.18 3.14-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12A11.5 11.5 0 0 0 12 .5Z"></path></svg>
+              </a>
+            </div>
+            <p class="mt-4 text-sm leading-relaxed text-muted">
+              A first-principles GPT-style language model implemented in Python and Jupyter — spanning a custom 5G/telecom BPE tokenizer, embeddings, multi-head self-attention, LayerNorm, GELU, and MiniGPT.
+            </p>
+            <dl class="mt-7 grid grid-cols-3 gap-px border border-line bg-line">
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">Tokenizer</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">BPE</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">Custom Vocab</span></dd></div>
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">Model</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">MiniGPT</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">From Scratch</span></dd></div>
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">Domain</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">5G</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">Telecom Corpus</span></dd></div>
+            </dl>
+            <ul class="mt-6 flex flex-wrap gap-1.5">
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Python</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">PyTorch</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">BPE Tokenizer</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Transformers</li>
+            </ul>
+            <div class="mt-auto flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-line pt-6">
+              <button type="button" data-project-open="siri-llm" class="group/btn inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-fg">
+                <span class="link-draw">Details</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" class="transition-transform duration-300 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </button>
+              <a href="https://github.com/KrsnaOn/Siri-LLM" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-muted hover:text-fg">
+                <span class="link-draw">Repository</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </a>
+            </div>
+          </article>
+        </li>
+
+        <!-- Project 4: VULNEX -->
+        <li class="reveal h-full" style="--reveal-delay: 80ms">
+          <article class="card group flex h-full flex-col p-7 md:p-8">
+            <div class="flex items-start justify-between gap-4">
+              <h3 class="text-xl font-semibold leading-snug tracking-tight md:text-2xl">VULNEX — AI Smart Contract Auditor</h3>
+              <a href="https://github.com/KrsnaOn/VULNEX" target="_blank" rel="noopener noreferrer" aria-label="VULNEX on GitHub" class="mt-0.5 shrink-0 text-faint transition-colors duration-300 hover:text-fg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.04 1.78 2.72 1.27 3.38.97.1-.75.4-1.27.73-1.56-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .96-.3 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.48 3.14-1.18 3.14-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12A11.5 11.5 0 0 0 12 .5Z"></path></svg>
+              </a>
+            </div>
+            <p class="mt-4 text-sm leading-relaxed text-muted">
+              AI-assisted Solidity auditing platform that detects vulnerabilities, suggests patches, diffs audit versions, hashes reports via SHA-256, and records verifiable attestations on Ethereum Sepolia via MetaMask.
+            </p>
+            <dl class="mt-7 grid grid-cols-3 gap-px border border-line bg-line">
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">Network</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">Sepolia</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">On-Chain Attest</span></dd></div>
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">Hashing</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">SHA-256</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">Report Hash</span></dd></div>
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">Wallet</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">ethers v6</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">MetaMask</span></dd></div>
+            </dl>
+            <ul class="mt-6 flex flex-wrap gap-1.5">
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Solidity</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">ethers v6</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Node.js</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">OpenRouter AI</li>
+            </ul>
+            <div class="mt-auto flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-line pt-6">
+              <button type="button" data-project-open="vulnex" class="group/btn inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-fg">
+                <span class="link-draw">Details</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" class="transition-transform duration-300 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </button>
+              <a href="https://vulnex-one.vercel.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-muted hover:text-fg">
+                <span class="link-draw">Live demo</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </a>
+            </div>
+          </article>
+        </li>
+
+        <!-- Project 5: AI Legal Aid Multi-Agent System -->
+        <li class="reveal h-full">
+          <article class="card group flex h-full flex-col p-7 md:p-8">
+            <div class="flex items-start justify-between gap-4">
+              <h3 class="text-xl font-semibold leading-snug tracking-tight md:text-2xl">AI Legal Aid Multi-Agent System</h3>
+              <a href="https://github.com/KrsnaOn/-AI-Legal-Aid-Multi-Agent-System" target="_blank" rel="noopener noreferrer" aria-label="AI Legal Aid Multi-Agent System on GitHub" class="mt-0.5 shrink-0 text-faint transition-colors duration-300 hover:text-fg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.04 1.78 2.72 1.27 3.38.97.1-.75.4-1.27.73-1.56-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .96-.3 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.48 3.14-1.18 3.14-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12A11.5 11.5 0 0 0 12 .5Z"></path></svg>
+              </a>
+            </div>
+            <p class="mt-4 text-sm leading-relaxed text-muted">
+              A FastAPI-backed multi-agent legal assistant coordinating Contract Review, Compliance Checking, Legal Q&amp;A RAG, and Case Research agents with TF-IDF retrieval and Groq / IBM Granite support.
+            </p>
+            <dl class="mt-7 grid grid-cols-3 gap-px border border-line bg-line">
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">Agents</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">4 Agents</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">Orchestrated</span></dd></div>
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">RAG Engine</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">TF-IDF</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">Legal RAG</span></dd></div>
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">Backend</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">FastAPI</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">REST API</span></dd></div>
+            </dl>
+            <ul class="mt-6 flex flex-wrap gap-1.5">
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Python</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">FastAPI</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">IBM Granite / Groq</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Langflow</li>
+            </ul>
+            <div class="mt-auto flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-line pt-6">
+              <button type="button" data-project-open="legal-aid" class="group/btn inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-fg">
+                <span class="link-draw">Details</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" class="transition-transform duration-300 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </button>
+              <a href="https://github.com/KrsnaOn/-AI-Legal-Aid-Multi-Agent-System" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-muted hover:text-fg">
+                <span class="link-draw">Repository</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </a>
+            </div>
+          </article>
+        </li>
+
+        <!-- Project 6: Sahi Jagah -->
+        <li class="reveal h-full" style="--reveal-delay: 80ms">
+          <article class="card group flex h-full flex-col p-7 md:p-8">
+            <div class="flex items-start justify-between gap-4">
+              <h3 class="text-xl font-semibold leading-snug tracking-tight md:text-2xl">Sahi Jagah — Civic Grievance Router</h3>
+              <a href="https://github.com/KrsnaOn/Sahi_Jagah" target="_blank" rel="noopener noreferrer" aria-label="Sahi Jagah on GitHub" class="mt-0.5 shrink-0 text-faint transition-colors duration-300 hover:text-fg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.04 1.78 2.72 1.27 3.38.97.1-.75.4-1.27.73-1.56-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .96-.3 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.48 3.14-1.18 3.14-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12A11.5 11.5 0 0 0 12 .5Z"></path></svg>
+              </a>
+            </div>
+            <p class="mt-4 text-sm leading-relaxed text-muted">
+              Multilingual civic-tech AI prototype that routes citizen grievances across ~90 central ministries and state jurisdictions, then drafts side-by-side formal complaints without fabricating facts.
+            </p>
+            <dl class="mt-7 grid grid-cols-3 gap-px border border-line bg-line">
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">Journey</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">4 Screens</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">End-to-End</span></dd></div>
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">Routing</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">OpenAI</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">Jurisdiction AI</span></dd></div>
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">Languages</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">4+</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">Indic Languages</span></dd></div>
+            </dl>
+            <ul class="mt-6 flex flex-wrap gap-1.5">
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">HTML / CSS / JS</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">OpenAI API</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Vercel</li>
+            </ul>
+            <div class="mt-auto flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-line pt-6">
+              <button type="button" data-project-open="sahi-jagah" class="group/btn inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-fg">
+                <span class="link-draw">Details</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" class="transition-transform duration-300 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </button>
+              <a href="https://sahi-jagah-t8k9.vercel.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-muted hover:text-fg">
+                <span class="link-draw">Live demo</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </a>
+            </div>
+          </article>
+        </li>
+
+        <!-- Project 7: MEDVEIL -->
+        <li class="reveal h-full">
+          <article class="card group flex h-full flex-col p-7 md:p-8">
+            <div class="flex items-start justify-between gap-4">
+              <h3 class="text-xl font-semibold leading-snug tracking-tight md:text-2xl">MEDVEIL — Private Healthcare Claims</h3>
+              <a href="https://github.com/KrsnaOn/MEDVEIL" target="_blank" rel="noopener noreferrer" aria-label="MEDVEIL on GitHub" class="mt-0.5 shrink-0 text-faint transition-colors duration-300 hover:text-fg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.04 1.78 2.72 1.27 3.38.97.1-.75.4-1.27.73-1.56-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .96-.3 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.48 3.14-1.18 3.14-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12A11.5 11.5 0 0 0 12 .5Z"></path></svg>
+              </a>
+            </div>
+            <p class="mt-4 text-sm leading-relaxed text-muted">
+              2nd Runner-Up (Web3 Track) at Hack a Sol 5.0, IIIT-Naya Raipur. Proves insurance claim validity via Groth16 Zero-Knowledge Proofs and EdDSA while keeping patient records encrypted off-chain on IPFS.
+            </p>
+            <dl class="mt-7 grid grid-cols-3 gap-px border border-line bg-line">
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">Award</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">2nd</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">Web3 Runner-Up</span></dd></div>
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">ZK System</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">Groth16</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">ZK Proofs</span></dd></div>
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">Encryption</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">AES-256</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">IPFS Storage</span></dd></div>
+            </dl>
+            <ul class="mt-6 flex flex-wrap gap-1.5">
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Groth16 ZKP</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">EdDSA</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Solidity</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">IPFS</li>
+            </ul>
+            <div class="mt-auto flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-line pt-6">
+              <button type="button" data-project-open="medveil" class="group/btn inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-fg">
+                <span class="link-draw">Details</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" class="transition-transform duration-300 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </button>
+              <a href="https://github.com/KrsnaOn/MEDVEIL" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-muted hover:text-fg">
+                <span class="link-draw">Repository</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </a>
+            </div>
+          </article>
+        </li>
+
+        <!-- Project 8: Deal-ID Layer -->
+        <li class="reveal h-full" style="--reveal-delay: 80ms">
+          <article class="card group flex h-full flex-col p-7 md:p-8">
+            <div class="flex items-start justify-between gap-4">
+              <h3 class="text-xl font-semibold leading-snug tracking-tight md:text-2xl">Deal-ID Layer — Fraud Freeze</h3>
+              <a href="https://github.com/KrsnaOn/Deal-ID-Layer-Transaction-level-freeze" target="_blank" rel="noopener noreferrer" aria-label="Deal-ID Layer on GitHub" class="mt-0.5 shrink-0 text-faint transition-colors duration-300 hover:text-fg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.04 1.78 2.72 1.27 3.38.97.1-.75.4-1.27.73-1.56-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .96-.3 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.48 3.14-1.18 3.14-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12A11.5 11.5 0 0 0 12 .5Z"></path></svg>
+              </a>
+            </div>
+            <p class="mt-4 text-sm leading-relaxed text-muted">
+              Fintech prototype for DCGC 2.0 Hack Sprint that freezes only a single disputed transaction via a sealed Deal ID with role isolation, SHA-256 proof packs, and Gemini risk analysis.
+            </p>
+            <dl class="mt-7 grid grid-cols-3 gap-px border border-line bg-line">
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">Roles</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">3 Roles</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">Isolated Portals</span></dd></div>
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">Proofs</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">SHA-256</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">Proof Packs</span></dd></div>
+              <div class="bg-bg px-2 py-4 text-center"><dt class="sr-only">AI</dt><dd><span class="block font-display text-lg font-semibold tracking-tight">Gemini</span><span class="mt-1 block font-mono text-[9px] uppercase leading-tight tracking-[0.1em] text-faint">Risk Analysis</span></dd></div>
+            </dl>
+            <ul class="mt-6 flex flex-wrap gap-1.5">
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">HTML / CSS / JS</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Gemini API</li>
+              <li class="border border-line px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-faint">Firebase</li>
+            </ul>
+            <div class="mt-auto flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-line pt-6">
+              <button type="button" data-project-open="deal-id" class="group/btn inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-fg">
+                <span class="link-draw">Details</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" class="transition-transform duration-300 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </button>
+              <a href="https://dead-id.web.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-muted hover:text-fg">
+                <span class="link-draw">Live demo</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </a>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 05 / Hackathons & Communities -->
+    <section id="hackathons" class="scroll-mt-24 border-y border-line bg-surface py-24 md:py-32">
+      <div class="mx-auto max-w-[1240px] px-5 sm:px-8 lg:px-12">
+        <header class="mb-14 md:mb-20">
+          <div class="reveal flex items-center gap-4">
+            <span class="mono-label">05 <span class="mx-1 opacity-40">/</span> Hackathons &amp; Communities</span>
+            <span class="h-px flex-1 bg-line"></span>
+          </div>
+          <h2 class="reveal mt-6 max-w-3xl text-4xl font-semibold leading-[1.05] sm:text-5xl md:text-6xl" style="--reveal-delay: 80ms">
+            Sprints &amp; communities.
+          </h2>
+          <p class="reveal mt-6 max-w-2xl text-base leading-relaxed text-muted md:text-lg" style="--reveal-delay: 160ms">
+            Shipping rapid prototypes under hackathon constraints and growing alongside AI/ML &amp; Web3 student builders.
+          </p>
+        </header>
+
+        <ul class="grid gap-4 md:grid-cols-2">
+          <li class="reveal h-full">
+            <article class="card flex h-full flex-col p-7 md:p-8">
+              <div class="flex items-start justify-between gap-4">
+                <span class="mono-label">IIIT-Naya Raipur · Web3 Track</span>
+                <span class="shrink-0 border border-fg px-2 py-0.5 font-mono text-[10px] uppercase tracking-[0.14em]">2nd Runner-Up</span>
+              </div>
+              <h3 class="mt-5 text-xl font-semibold leading-snug tracking-tight md:text-2xl">Hack a Sol 5.0 — MEDVEIL</h3>
+              <p class="mt-2 font-mono text-sm text-muted">Team: Krishna, Jyoti Dhimar &amp; Aayush Verma</p>
+              <ul class="mt-6 space-y-2.5 border-t border-line pt-6">
+                <li class="relative pl-5 text-sm leading-relaxed text-muted">
+                  <span aria-hidden="true" class="absolute left-0 top-[9px] h-px w-2.5 bg-line-strong"></span>
+                  Secured 2nd Runner-Up in the Web3 Track by building MEDVEIL, allowing hospitals to prove insurance claim eligibility without exposing patients' medical records.
+                </li>
+                <li class="relative pl-5 text-sm leading-relaxed text-muted">
+                  <span aria-hidden="true" class="absolute left-0 top-[9px] h-px w-2.5 bg-line-strong"></span>
+                  Combined Groth16 Zero-Knowledge Proofs, BabyJubJub EdDSA signatures, Solidity settlement contracts, AES-256-GCM encryption, and IPFS (<a href="https://github.com/KrsnaOn/MEDVEIL" target="_blank" rel="noopener noreferrer" class="link-draw text-fg">github.com/KrsnaOn/MEDVEIL</a>).
+                </li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="reveal h-full" style="--reveal-delay: 80ms">
+            <article class="card flex h-full flex-col p-7 md:p-8">
+              <div class="flex items-start justify-between gap-4">
+                <span class="mono-label">2025 · SSTC Bhilai</span>
+                <span class="shrink-0 border border-fg px-2 py-0.5 font-mono text-[10px] uppercase tracking-[0.14em]">Qualifier</span>
+              </div>
+              <h3 class="mt-5 text-xl font-semibold leading-snug tracking-tight md:text-2xl">Smart India Hackathon (SIH) 2025</h3>
+              <p class="mt-2 font-mono text-sm text-muted">Internal Round Qualifier · Team Lead</p>
+              <ul class="mt-6 space-y-2.5 border-t border-line pt-6">
+                <li class="relative pl-5 text-sm leading-relaxed text-muted">
+                  <span aria-hidden="true" class="absolute left-0 top-[9px] h-px w-2.5 bg-line-strong"></span>
+                  Qualified the internal institutional round at Shri Shankaracharya Technical Campus with an AI-driven problem-solving project.
+                </li>
+                <li class="relative pl-5 text-sm leading-relaxed text-muted">
+                  <span aria-hidden="true" class="absolute left-0 top-[9px] h-px w-2.5 bg-line-strong"></span>
+                  Led ideation, prototype architecture, and live technical pitch presentation with the team.
+                </li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="reveal h-full" style="--reveal-delay: 80ms">
+            <article class="card flex h-full flex-col p-7 md:p-8">
+              <div class="flex items-start justify-between gap-4">
+                <span class="mono-label">DCGC 2.0 Hack Sprint</span>
+                <a href="https://github.com/KrsnaOn/Deal-ID-Layer-Transaction-level-freeze" target="_blank" rel="noopener noreferrer" class="shrink-0 font-mono text-[10px] uppercase tracking-[0.14em] text-fg hover:opacity-80">
+                  <span class="link-draw">GitHub ↗</span>
+                </a>
+              </div>
+              <h3 class="mt-5 text-xl font-semibold leading-snug tracking-tight md:text-2xl">Deal-ID Layer — Transaction-Level Freeze</h3>
+              <p class="mt-2 font-mono text-sm text-muted">GeeksforGeeks × Google Cloud · Problem Statement 7</p>
+              <ul class="mt-6 space-y-2.5 border-t border-line pt-6">
+                <li class="relative pl-5 text-sm leading-relaxed text-muted">
+                  <span aria-hidden="true" class="absolute left-0 top-[9px] h-px w-2.5 bg-line-strong"></span>
+                  Built a fintech prototype that freezes only a single disputed transaction using a sealed Deal ID instead of locking an innocent user's entire bank account.
+                </li>
+                <li class="relative pl-5 text-sm leading-relaxed text-muted">
+                  <span aria-hidden="true" class="absolute left-0 top-[9px] h-px w-2.5 bg-line-strong"></span>
+                  Implemented Payer/Payee/Reviewer role isolation, SHA-256 proof packs, inflow spike explanations, and optional Gemini risk analysis, live at <a href="https://dead-id.web.app" target="_blank" rel="noopener noreferrer" class="link-draw whitespace-nowrap text-fg">dead-id.web.app</a>.
+                </li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="reveal h-full">
+            <article class="card flex h-full flex-col p-7 md:p-8">
+              <div class="flex items-start justify-between gap-4">
+                <span class="mono-label">Aug 2026 · Civic Tech</span>
+                <a href="https://sahi-jagah-t8k9.vercel.app/" target="_blank" rel="noopener noreferrer" class="shrink-0 font-mono text-[10px] uppercase tracking-[0.14em] text-fg hover:opacity-80">
+                  <span class="link-draw">Live ↗</span>
+                </a>
+              </div>
+              <h3 class="mt-5 text-xl font-semibold leading-snug tracking-tight md:text-2xl">Build What Moves India</h3>
+              <p class="mt-2 font-mono text-sm text-muted">Sahi Jagah — Jurisdiction-Aware Grievance Routing</p>
+              <ul class="mt-6 space-y-2.5 border-t border-line pt-6">
+                <li class="relative pl-5 text-sm leading-relaxed text-muted">
+                  <span aria-hidden="true" class="absolute left-0 top-[9px] h-px w-2.5 bg-line-strong"></span>
+                  Built a 4-screen multilingual citizen intake flow replacing ~90 confusing central ministry dropdowns with OpenAI-powered jurisdiction routing.
+                </li>
+                <li class="relative pl-5 text-sm leading-relaxed text-muted">
+                  <span aria-hidden="true" class="absolute left-0 top-[9px] h-px w-2.5 bg-line-strong"></span>
+                  Generates strictly grounded bilingual complaint drafts and flags state-subject matters before submission.
+                </li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="reveal md-span-2 h-full" style="--reveal-delay: 80ms">
+            <article class="card flex h-full flex-col p-7 md:p-8">
+              <div class="flex items-start justify-between gap-4">
+                <span class="mono-label">Ongoing</span>
+                <span class="shrink-0 border border-fg px-2 py-0.5 font-mono text-[10px] uppercase tracking-[0.14em]">Active</span>
+              </div>
+              <h3 class="mt-5 text-xl font-semibold leading-snug tracking-tight md:text-2xl">Open-Source &amp; AI/ML Student Communities</h3>
+              <p class="mt-2 font-mono text-sm text-muted">Hackathons, Open-Source Events &amp; Peer Learning</p>
+              <ul class="mt-6 space-y-2.5 border-t border-line pt-6">
+                <li class="relative pl-5 text-sm leading-relaxed text-muted">
+                  <span aria-hidden="true" class="absolute left-0 top-[9px] h-px w-2.5 bg-line-strong"></span>
+                  Active participant across hackathons, open-source initiatives, and student AI/ML engineering communities.
+                </li>
+                <li class="relative pl-5 text-sm leading-relaxed text-muted">
+                  <span aria-hidden="true" class="absolute left-0 top-[9px] h-px w-2.5 bg-line-strong"></span>
+                  Authoring transparent, beginner-friendly NLP and transformer notebooks so peers can learn LLM internals from scratch.
+                </li>
+              </ul>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 06 / Research & Educational Notebooks -->
+    <section id="research" class="mx-auto max-w-[1240px] scroll-mt-24 px-5 py-24 sm:px-8 md:py-32 lg:px-12">
+      <header class="mb-14 md:mb-20">
+        <div class="reveal flex items-center gap-4">
+          <span class="mono-label">06 <span class="mx-1 opacity-40">/</span> Notebooks &amp; Content</span>
+          <span class="h-px flex-1 bg-line"></span>
+        </div>
+        <h2 class="reveal mt-6 max-w-3xl text-4xl font-semibold leading-[1.05] sm:text-5xl md:text-6xl" style="--reveal-delay: 80ms">
+          NLP &amp; Deep Learning Content.
+        </h2>
+      </header>
+
+      <ol class="border-t border-line">
+        <li class="border-b border-line">
+          <article class="reveal grid gap-y-5 py-9 md:grid-cols-[10rem_1fr] md:gap-x-10 md:py-11">
+            <div>
+              <span class="mono-label block text-fg">Deep-Dive Notebook</span>
+              <span class="mt-2 block font-mono text-[11px] text-faint">iSignal Research</span>
+            </div>
+            <div>
+              <h3 class="max-w-3xl text-lg font-semibold leading-snug tracking-tight md:text-2xl">
+                Transformer Block Deep-Dive &amp; From-Scratch MiniGPT
+              </h3>
+              <p class="mt-3 text-sm leading-relaxed text-muted max-w-2xl">
+                Jupyter notebook walking through layer normalization, GELU activations, residual connections, and a complete <code>MiniGPT</code> architecture implemented without high-level shortcuts.
+              </p>
+              <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
+                <span class="font-mono text-[11px] text-faint">LayerNorm · GELU · Residual Blocks</span>
+                <a href="https://github.com/KrsnaOn/Siri-LLM" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-fg">
+                  <span class="link-draw">View Siri-LLM</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" class="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </li>
+
+        <li class="border-b border-line">
+          <article class="reveal grid gap-y-5 py-9 md:grid-cols-[10rem_1fr] md:gap-x-10 md:py-11" style="--reveal-delay: 80ms">
+            <div>
+              <span class="mono-label block text-fg">Tokenizer &amp; Embeddings</span>
+              <span class="mt-2 block font-mono text-[11px] text-faint">iSignal Research</span>
+            </div>
+            <div>
+              <h3 class="max-w-3xl text-lg font-semibold leading-snug tracking-tight md:text-2xl">
+                Custom 5G &amp; Telecom-Domain BPE Tokenizer Pipeline
+              </h3>
+              <p class="mt-3 text-sm leading-relaxed text-muted max-w-2xl">
+                Trained a custom Byte-Pair Encoding (BPE) tokenizer on wireless and 5G telecom vocabulary and visualized the complete token and positional embedding transformation pipeline.
+              </p>
+              <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
+                <span class="font-mono text-[11px] text-faint">BPE · Token IDs · Positional Embeddings</span>
+              </div>
+            </div>
+          </article>
+        </li>
+
+        <li class="border-b border-line">
+          <article class="reveal grid gap-y-5 py-9 md:grid-cols-[10rem_1fr] md:gap-x-10 md:py-11" style="--reveal-delay: 140ms">
+            <div>
+              <span class="mono-label block text-fg">Curriculum &amp; Deck</span>
+              <span class="mt-2 block font-mono text-[11px] text-faint">iSignal Research</span>
+            </div>
+            <div>
+              <h3 class="max-w-3xl text-lg font-semibold leading-snug tracking-tight md:text-2xl">
+                NLP Pipeline Walkthrough &amp; Self-Attention Presentation Deck
+              </h3>
+              <p class="mt-3 text-sm leading-relaxed text-muted max-w-2xl">
+                Step-by-step learner documentation spanning raw corpus cleaning and BPE tokenization through multi-head self-attention, paired with a visual self-attention slide deck for educational delivery.
+              </p>
+              <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
+                <span class="font-mono text-[11px] text-faint">Multi-Head Self-Attention · Educational Delivery</span>
+              </div>
+            </div>
+          </article>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 07 / Contact -->
+    <section id="contact" class="scroll-mt-24 border-t border-line bg-surface">
+      <div class="mx-auto max-w-[1240px] px-5 py-24 sm:px-8 md:py-32 lg:px-12">
+        <header class="mb-14 md:mb-20">
+          <div class="reveal flex items-center gap-4">
+            <span class="mono-label">07 <span class="mx-1 opacity-40">/</span> Contact</span>
+            <span class="h-px flex-1 bg-line"></span>
+          </div>
+          <h2 class="reveal mt-6 max-w-3xl text-4xl font-semibold leading-[1.05] sm:text-5xl md:text-6xl" style="--reveal-delay: 80ms">
+            Let's build something together.
+          </h2>
+        </header>
+
+        <div class="grid gap-14 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
+          <div>
+            <p class="reveal max-w-md text-base leading-relaxed text-muted md:text-lg">
+              Open to entry-level AI/ML engineering roles, NLP &amp; RAG research collaborations, and hackathon teams. The fastest way to reach me is email.
+            </p>
+
+            <ul class="reveal mt-10 space-y-px border-y border-line" style="--reveal-delay: 80ms">
+              <li>
+                <a href="mailto:Krishnabarnwal484@gmail.com" class="group flex items-center gap-4 border-b border-line py-5 last:border-b-0">
+                  <svg width="17" height="17" viewBox="0 0 24 24" class="shrink-0 text-faint transition-colors duration-300 group-hover:text-fg" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2.5" y="4.5" width="19" height="15" rx="1.5"></rect>
+                    <path d="m3 6 9 6.5L21 6"></path>
+                  </svg>
+                  <span class="min-w-0">
+                    <span class="mono-label block">Email</span>
+                    <span class="link-draw mt-1 block break-all text-sm">Krishnabarnwal484@gmail.com</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href="tel:+918602671817" class="group flex items-center gap-4 border-b border-line py-5">
+                  <svg width="17" height="17" viewBox="0 0 24 24" class="shrink-0 text-faint transition-colors duration-300 group-hover:text-fg" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21.5 16.9v2.6a1.8 1.8 0 0 1-2 1.8 17.8 17.8 0 0 1-7.7-2.7 17.4 17.4 0 0 1-5.4-5.4A17.8 17.8 0 0 1 3.7 5.4 1.8 1.8 0 0 1 5.5 3.5h2.6a1.8 1.8 0 0 1 1.8 1.5c.1.9.3 1.7.7 2.5a1.8 1.8 0 0 1-.4 1.9l-1.1 1.1a14.3 14.3 0 0 0 5.4 5.4l1.1-1.1a1.8 1.8 0 0 1 1.9-.4c.8.3 1.6.6 2.5.7a1.8 1.8 0 0 1 1.5 1.8Z"></path>
+                  </svg>
+                  <span>
+                    <span class="mono-label block">Phone</span>
+                    <span class="link-draw mt-1 block text-sm">+91-8602671817</span>
+                  </span>
+                </a>
+              </li>
+              <li class="flex items-center gap-4 py-5">
+                <svg width="17" height="17" viewBox="0 0 24 24" class="shrink-0 text-faint" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10.5c0 6-8 11.5-8 11.5s-8-5.5-8-11.5a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10.3" r="2.8"></circle>
+                </svg>
+                <span>
+                  <span class="mono-label block">Location</span>
+                  <span class="mt-1 block text-sm text-muted">Bhilai, Chhattisgarh, India</span>
+                </span>
+              </li>
+            </ul>
+
+            <ul class="reveal mt-8 flex items-center gap-3" style="--reveal-delay: 160ms">
+              <li>
+                <a href="https://github.com/KrsnaOn" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" class="grid h-10 w-10 place-items-center border border-line text-muted transition-all duration-300 hover:-translate-y-0.5 hover:border-fg hover:bg-fg hover:text-bg">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.04 1.78 2.72 1.27 3.38.97.1-.75.4-1.27.73-1.56-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .96-.3 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.48 3.14-1.18 3.14-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12A11.5 11.5 0 0 0 12 .5Z"></path></svg>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/krishnaon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" class="grid h-10 w-10 place-items-center border border-line text-muted transition-all duration-300 hover:-translate-y-0.5 hover:border-fg hover:bg-fg hover:text-bg">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.36V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13Zm1.78 13.02H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .78 0 1.74v20.52C0 23.22.79 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.74V1.74C24 .78 23.2 0 22.22 0Z"></path></svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <form id="contact-form" novalidate class="reveal card p-7 md:p-9" style="--reveal-delay: 100ms">
+            <span class="mono-label">// send a message</span>
+            <div class="mt-7 space-y-6">
+              <div>
+                <label for="contact-name" class="mono-label">Name</label>
+                <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Your name" class="mt-2.5 w-full border-b border-line-strong bg-transparent pb-2.5 text-sm outline-none transition-colors duration-300 placeholder:text-faint focus:border-fg">
+                <p id="contact-name-error" class="mt-2 hidden font-mono text-[10px] text-fg"></p>
+              </div>
+              <div>
+                <label for="contact-email" class="mono-label">Email</label>
+                <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" class="mt-2.5 w-full border-b border-line-strong bg-transparent pb-2.5 text-sm outline-none transition-colors duration-300 placeholder:text-faint focus:border-fg">
+                <p id="contact-email-error" class="mt-2 hidden font-mono text-[10px] text-fg"></p>
+              </div>
+              <div>
+                <label for="contact-message" class="mono-label">Message</label>
+                <textarea id="contact-message" name="message" rows="4" placeholder="What would you like to build?" class="mt-2.5 w-full border-b border-line-strong bg-transparent pb-2.5 text-sm outline-none transition-colors duration-300 placeholder:text-faint focus:border-fg"></textarea>
+                <p id="contact-message-error" class="mt-2 hidden font-mono text-[10px] text-fg"></p>
+              </div>
+            </div>
+            <div class="mt-8 flex flex-wrap items-center gap-5">
+              <button id="contact-submit" type="submit" class="magnetic-btn relative inline-flex items-center justify-center gap-2.5 px-6 py-3.5 font-mono text-[11px] uppercase tracking-[0.16em] select-none bg-fg text-bg hover:bg-transparent hover:text-fg border border-fg disabled:cursor-not-allowed disabled:opacity-50">
+                Send message
+                <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 12h15M13 6l6 6-6 6"></path>
+                </svg>
+              </button>
+              <p id="contact-status" role="status" aria-live="polite" class="font-mono text-[11px] text-muted"></p>
+            </div>
+            <p class="mt-6 border-t border-line pt-5 font-mono text-[10px] leading-relaxed text-faint">
+              Messages are saved directly via <code>POST /api/contact</code> (with optional SMTP forwarding to Krishnabarnwal484@gmail.com).
+            </p>
+          </form>
+        </div>
+      </div>
+
+      <footer class="border-t border-line">
+        <div class="mx-auto flex max-w-[1240px] flex-col items-center justify-between gap-4 px-5 py-9 sm:flex-row sm:px-8 lg:px-12">
+          <p class="font-mono text-[11px] text-faint">© 2026 Krishna</p>
+          <div class="flex flex-col items-center gap-1 sm:items-end">
+            <p class="font-mono text-[11px] text-faint">Inspired by editorial monochrome design · KrsnaOn</p>
+            <p class="font-mono text-[10px] text-faint/70">Bhilai, Chhattisgarh, India · B.Tech CSE (AI &amp; ML)</p>
+          </div>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Project Details Modal -->
+  <div id="project-modal" aria-hidden="true" class="fixed inset-0 z-[160] flex items-center justify-center p-4 sm:p-6">
+    <div id="project-modal-backdrop" class="absolute inset-0 bg-bg/80 backdrop-blur-md" aria-hidden="true"></div>
+    <div role="dialog" aria-modal="true" aria-label="Project details" tabindex="-1" class="modal-panel relative z-10 max-h-[88vh] w-full max-w-3xl overflow-y-auto border border-line-strong bg-bg p-7 shadow-2xl sm:p-10">
+      <div class="absolute right-0 top-0 z-20 flex items-center gap-2 p-3">
+        <button id="project-modal-close" type="button" aria-label="Close dialog" class="grid h-9 w-9 place-items-center border border-line bg-bg text-fg transition-colors duration-250 hover:border-fg hover:bg-fg hover:text-bg">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </button>
+      </div>
+      <div id="project-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Back to top button -->
+  <a id="back-to-top" href="#home" aria-label="Back to top" class="group fixed bottom-6 right-5 z-[115] grid h-11 w-11 place-items-center border border-line-strong bg-bg text-fg hover:border-fg hover:bg-fg hover:text-bg sm:bottom-8 sm:right-8">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="transition-transform duration-300 group-hover:-translate-y-0.5">
+      <path d="M12 19V5M5 12l7-7 7 7"></path>
+    </svg>
+  </a>
+
+  <!-- Custom Cursor (desktop fine-pointer) -->
+  <div aria-hidden="true">
+    <div id="cursor-dot" class="pointer-events-none fixed left-0 top-0 z-[150] h-1.5 w-1.5 rounded-full opacity-0 transition-opacity duration-300" style="background-color:#fff;mix-blend-mode:difference"></div>
+    <div id="cursor-ring" class="pointer-events-none fixed left-0 top-0 z-[150] h-9 w-9 rounded-full border opacity-0 transition-opacity duration-300" style="border-color:#fff;mix-blend-mode:difference"></div>
+    <div id="cursor-hand" class="pointer-events-none fixed left-0 top-0 z-[150] opacity-0 transition-[opacity,scale] duration-200 ease-out" style="mix-blend-mode:difference;transform-origin:11.875px 5.625px">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M8 13v-8.5a1.5 1.5 0 0 1 3 0v7.5"></path>
+        <path d="M11 11.5v-2a1.5 1.5 0 0 1 3 0v2.5"></path>
+        <path d="M14 10.5a1.5 1.5 0 0 1 3 0v1.5"></path>
+        <path d="M17 11.5a1.5 1.5 0 0 1 3 0v4.5a6 6 0 0 1 -6 6h-2h.208a6 6 0 0 1 -5.012 -2.7l-.196 -.3c-.312 -.479 -1.407 -2.388 -3.286 -5.728a1.5 1.5 0 0 1 .536 -2.022a1.867 1.867 0 0 1 2.28 .28l1.47 1.47"></path>
+        <path d="M5 3l-1 -1"></path>
+        <path d="M4 7h-1"></path>
+        <path d="M14 3l1 -1"></path>
+        <path d="M15 6h1"></path>
+      </svg>
+    </div>
+  </div>
+
+  <script src="js/portfolio.js" defer></script>
+</body>
+</html>

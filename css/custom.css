@@ -1,0 +1,315 @@
+/* Companion styles for scroll reveals, hero canvas, modal, and mobile menu */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero-stagger {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--hero-delay, 0ms);
+}
+
+.hero-stagger.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#hero-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.nav-active-line {
+  position: absolute;
+  left: 0.875rem;
+  right: 0.875rem;
+  bottom: -2px;
+  height: 1px;
+  background-color: var(--fg);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+a[aria-current="true"] .nav-active-line {
+  transform: scaleX(1);
+}
+
+.magnetic-btn {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+              color 0.3s,
+              background-color 0.3s,
+              border-color 0.3s;
+}
+
+#project-modal {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.22s ease;
+}
+
+#project-modal.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+#project-modal .modal-panel {
+  opacity: 0;
+  transform: translateY(18px) scale(0.985);
+  transition: opacity 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#project-modal.is-open .modal-panel {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+#mobile-menu {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#mobile-menu.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+#back-to-top {
+  opacity: 0;
+  transform: translateY(14px);
+  pointer-events: none;
+  transition: opacity 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+              color 0.3s,
+              background-color 0.3s,
+              border-color 0.3s;
+}
+
+#back-to-top.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .hero-stagger {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* Ensure monochrome-to-color logo hover works consistently */
+.skill-tile:hover .logo-mono,
+.skill-tile:focus-visible .logo-mono {
+  opacity: 0;
+}
+
+.skill-tile:hover .logo-color,
+.skill-tile:focus-visible .logo-color {
+  opacity: 1;
+}
+
+[data-theme="dark"] .logo-invert-dark {
+  filter: invert(1);
+}
+
+/* Show desktop nav at 1024px+ cleanly */
+.nav-desktop {
+  display: none;
+}
+.nav-mobile-toggle {
+  display: grid;
+}
+@media (min-width: 1024px) {
+  .nav-desktop {
+    display: flex;
+  }
+  .nav-mobile-toggle {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) {
+  .md-span-2 {
+    grid-column: span 2 / span 2;
+  }
+}
+
+/* Refined 2026 visual system */
+:root {
+  --accent: #7c8cff;
+  --accent-strong: #9aa5ff;
+  --accent-soft: rgba(124, 140, 255, 0.13);
+  --card-radius: 18px;
+}
+
+[data-theme="dark"] {
+  --accent: #9aa5ff;
+  --accent-strong: #c4caFF;
+  --accent-soft: rgba(154, 165, 255, 0.12);
+}
+
+body {
+  background-image:
+    radial-gradient(circle at 12% 8%, var(--accent-soft), transparent 20rem),
+    radial-gradient(circle at 88% 28%, rgba(79, 209, 197, 0.06), transparent 18rem);
+  background-attachment: fixed;
+}
+
+#site-header nav {
+  min-height: 56px;
+}
+
+#site-header.backdrop-blur-xl {
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+.nav-desktop a[aria-current="true"] {
+  color: var(--accent) !important;
+}
+
+.nav-active-line {
+  background: linear-gradient(90deg, var(--accent), var(--accent-strong));
+  height: 2px;
+  bottom: -4px;
+}
+
+#home {
+  isolation: isolate;
+}
+
+#home::after {
+  content: "";
+  position: absolute;
+  right: 5%;
+  bottom: 9%;
+  width: min(38vw, 520px);
+  aspect-ratio: 1;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  opacity: 0.09;
+  box-shadow:
+    0 0 0 42px var(--accent-soft),
+    0 0 0 84px rgba(124, 140, 255, 0.025);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.dot-matrix {
+  opacity: 0.42;
+  mask-image: linear-gradient(to right, transparent 4%, black 28%, black 72%, transparent 96%);
+}
+
+#home h1 {
+  max-width: 9ch;
+  font-size: clamp(3.25rem, 8.5vw, 7.8rem);
+  line-height: 0.94;
+  letter-spacing: -0.065em;
+  background: linear-gradient(115deg, var(--fg) 20%, var(--accent) 78%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+#home .mono-label:first-child {
+  color: var(--accent);
+}
+
+.card,
+.skill-tile {
+  border-radius: var(--card-radius);
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease,
+    box-shadow 0.35s ease,
+    background-color 0.35s ease;
+}
+
+.card:hover,
+.skill-tile:hover,
+.skill-tile:focus-visible {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+  box-shadow: 0 20px 60px rgba(70, 82, 180, 0.11);
+}
+
+#projects ul.grid > li:first-child article {
+  background:
+    linear-gradient(145deg, var(--accent-soft), transparent 55%);
+}
+
+#projects article dl {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+#projects article dl > div {
+  background: color-mix(in srgb, var(--bg) 92%, var(--accent));
+}
+
+#project-modal .modal-panel {
+  border-radius: 20px;
+}
+
+#contact-form {
+  background:
+    linear-gradient(145deg, var(--accent-soft), transparent 58%);
+  backdrop-filter: blur(18px);
+}
+
+#contact-form input,
+#contact-form textarea {
+  border-radius: 0;
+}
+
+#contact-submit,
+#home .magnetic-btn {
+  border-radius: 999px;
+}
+
+#back-to-top {
+  border-radius: 999px;
+}
+
+@media (max-width: 767px) {
+  #home::after {
+    right: -38%;
+    bottom: 14%;
+    width: 78vw;
+  }
+
+  #home h1 {
+    max-width: 8ch;
+  }
+
+  #site-header nav {
+    min-height: 48px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .skill-tile {
+    transition: none;
+  }
+}
